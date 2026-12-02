@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/lambayeque/acts",
+ "path": "peru/lambayeque/acts",
+ "acts": 216,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Lambayeque",
+ "name": "Lambayeque",
+ "code": "PE-LAM",
+ "language": "es",
+ "coverage": "216 acts, 216 dated versions from 2007-09-25 to 2026-09-11; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2007-09-25",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Lambayeque.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
